@@ -1,3 +1,1 @@
 # heritagePedia
-# heritagePedia
-# heritagePedia
